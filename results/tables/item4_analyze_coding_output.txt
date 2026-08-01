@@ -1,0 +1,19 @@
+=== Technical reporting completeness (n=84) ===
+  AnchorBasedOrFree        Reported= 80 NotReported=  3 NA=  1 -> 96.4%
+  LossFunctionChange       Reported= 24 NotReported= 60 NA=  0 -> 28.6%
+  ParameterCount           Reported= 35 NotReported= 49 NA=  0 -> 41.7%
+  FLOPs                    Reported= 24 NotReported= 60 NA=  0 -> 28.6%
+  InputResolution          Reported= 65 NotReported= 19 NA=  0 -> 77.4%
+  ModelFileSize            Reported= 28 NotReported= 56 NA=  0 -> 33.3%
+  OriginalImageCount       Reported= 70 NotReported= 14 NA=  0 -> 83.3%
+  AugmentedImageCount      Reported= 38 NotReported= 45 NA=  1 -> 45.8%
+  ObjectInstanceCount      Reported= 36 NotReported= 46 NA=  2 -> 43.9%
+  TrainValTestSplitRatio   Reported= 66 NotReported= 18 NA=  0 -> 78.6%
+  SitesSeasons             Reported= 60 NotReported= 23 NA=  1 -> 72.3%
+  IoUConvention            Reported= 59 NotReported= 23 NA=  2 -> 72.0%
+  ConfidenceThreshold      Reported= 21 NotReported= 63 NA=  0 -> 25.0%
+  License                  Reported= 21 NotReported= 63 NA=  0 -> 25.0%
+  AnnotationProtocol       Reported= 66 NotReported= 18 NA=  0 -> 78.6%
+
+Merged 84 rows. Missing from Item1: 0. Missing from Item3: 0.
+Wrote Item4_evidence_matrix_full.csv (34 columns x 84 rows)

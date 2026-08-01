@@ -1,0 +1,11 @@
+Domain,Met,Partial,NotMet,NA,PctMet_of_scoreable
+DatasetRepresentativeness,48,9,21,6,61.5
+TrainTestIndependence,3,52,21,8,3.9
+LeakageRisk,4,13,58,9,5.3
+ExternalValidation,5,10,61,8,6.6
+BaselineFairness,54,16,13,1,65.1
+MetricCompleteness,71,5,5,3,87.7
+UncertaintyReporting,4,5,66,9,5.3
+HardwareLatencyReporting,44,26,7,7,57.1
+CodeDataAvailability,11,41,22,10,14.9
+Reproducibility,41,32,3,8,53.9

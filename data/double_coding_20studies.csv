@@ -1,0 +1,21 @@
+CiteNum,ShortCitation,FirstCoder_Tier,FirstCoder_DatasetRepresentativeness,FirstCoder_TrainTestIndependence,FirstCoder_LeakageRisk,FirstCoder_ExternalValidation,FirstCoder_BaselineFairness,FirstCoder_MetricCompleteness,FirstCoder_UncertaintyReporting,FirstCoder_HardwareLatencyReporting,FirstCoder_CodeDataAvailability,FirstCoder_Reproducibility,FirstCoder_AnalyticalAxis,FirstCoder_OperationalAxis,SecondCoder_Tier,SecondCoder_DatasetRepresentativeness,SecondCoder_TrainTestIndependence,SecondCoder_LeakageRisk,SecondCoder_ExternalValidation,SecondCoder_BaselineFairness,SecondCoder_MetricCompleteness,SecondCoder_UncertaintyReporting,SecondCoder_HardwareLatencyReporting,SecondCoder_CodeDataAvailability,SecondCoder_Reproducibility,SecondCoder_AnalyticalAxis,SecondCoder_OperationalAxis
+35,Cardellicchio et al. 2023,Ambiguous,NotMet,Partial,NotMet,NotMet,Partial,Met,NotMet,Partial,Partial,Partial,1,1,Ambiguous,NotMet,Partial,NotMet,NotMet,Partial,Met,NotMet,Partial,Partial,Partial,1,1
+44,Xiang et al. 2023,Tier 2,Partial,Met,Met,Met,Met,Met,NotMet,Met,Met,Met,1,1,Tier 2,Partial,Met,Met,Met,Met,Met,NotMet,Met,Met,Met,1,1
+46,Pu et al. 2023,Tier 3,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Met,Partial,Met,1,1,Tier 3,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Met,Partial,Met,1,1
+52,Zhang et al. 2024,Tier 3,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Met,Partial,Partial,1,1,Tier 3,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Met,Partial,Partial,1,1
+55,Ma et al. 2024,Tier 2,NotMet,NotMet,NotMet,Partial,Partial,Met,NotMet,Met,Partial,Partial,1,1,Tier 2,NotMet,NotMet,NotMet,Partial,Partial,Met,NotMet,Met,Partial,Partial,1,1
+60,Beyaz & Saripinar 2024,Tier 1,NotMet,NotMet,NotMet,NotMet,Met,Met,NotMet,Met,NotMet,Partial,1,1,Tier 1,NotMet,NotMet,NotMet,NotMet,Met,Met,NotMet,Met,NotMet,Partial,1,1
+72,Wu et al. 2026,Tier 3,Met,Partial,NotMet,Partial,Met,Met,NotMet,Partial,NotMet,Partial,2,1,Tier 3,Met,Partial,NotMet,Partial,Met,Met,NotMet,Partial,NotMet,Partial,2,1
+75,Jia et al. 2023,Tier 3,NotMet,NotMet,NotMet,NotMet,Met,Met,NotMet,Met,Partial,Met,1,1,Tier 3,NotMet,NotMet,NotMet,NotMet,Met,Met,NotMet,Met,Partial,Met,1,1
+81,Subramanian & Paramasivam 2026,Ambiguous,Met,NotMet,NotMet,NotMet,Partial,Met,NotMet,Partial,NotMet,Partial,1,1,Ambiguous,Met,NotMet,NotMet,NotMet,Partial,Met,NotMet,Partial,NotMet,Partial,1,1
+94,Safre et al. 2024,Ambiguous,NA,NA,NA,NA,NotMet,Partial,NA,NA,NA,NA,2,2,Ambiguous,NA,NA,NA,NA,NotMet,Partial,NA,NA,NA,NA,2,2
+97,Pinheiro et al. 2023,Tier 3,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Partial,Met,Partial,2,1,Tier 2,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Partial,Met,Partial,2,1
+99,Sun and Wang 2025,Tier 3,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Met,NotMet,Partial,2,1,Tier 3,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Met,NotMet,Partial,2,1
+102,Liu et al. 2025,Tier 3,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Met,Partial,Met,2,1,Tier 3,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Met,Partial,Met,2,1
+109,Ye et al. 2025,Tier 3,Met,Partial,NotMet,NotMet,NotMet,Met,NotMet,Met,Partial,Partial,1,4,Tier 2,Met,Partial,NotMet,NotMet,NotMet,Met,NotMet,Met,Partial,Partial,1,4
+111,Yang et al. 2024,Tier 3,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Partial,Partial,NotMet,1,4,Tier 2,Met,Partial,NotMet,NotMet,Met,Met,NotMet,Partial,Partial,NotMet,1,4
+126,Zheng et al. 2026,Ambiguous,NA,NA,NA,NA,Partial,NotMet,NA,NA,NA,NA,1,1,Ambiguous,NA,NA,NA,NA,Partial,NotMet,NA,NA,NA,NA,1,1
+128,Barbosa et al. 2026,Tier 1,NotMet,Partial,NotMet,NotMet,NotMet,NotMet,NotMet,NotMet,Partial,Met,2,1,Tier 1,NotMet,Partial,NotMet,NotMet,NotMet,NotMet,NotMet,NotMet,Partial,Met,2,1
+133,Yang et al. 2025,Tier 2,Partial,Partial,Partial,Partial,Met,Met,Partial,Partial,Partial,Met,2,1,Tier 2,Partial,Partial,Partial,Partial,Met,Met,Partial,Partial,Partial,Met,2,1
+136,Ferraz et al. 2025,Tier 3,Met,Partial,NotMet,NotMet,NotMet,Met,NotMet,Partial,Partial,Partial,1,1,Tier 2,Met,Partial,NotMet,NotMet,NotMet,Met,NotMet,Partial,Partial,Partial,1,1
+145,Chen et al. 2024,Tier 3,Met,Partial,Partial,NotMet,Met,Met,NotMet,NotMet,Partial,Partial,2,1,Tier 2,Met,Partial,Partial,NotMet,Met,Met,NotMet,NotMet,Partial,Partial,2,1

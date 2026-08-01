@@ -1,0 +1,67 @@
+Merged 84 rows (of 84 coded, 84 in S3 Role-A)
+
+=== Overall domain summary (n=84) ===
+  DatasetRepresentativeness    Met= 48 Partial=  9 NotMet= 21 NA=  6  -> 61.5% Met (of 78 scoreable)
+  TrainTestIndependence        Met=  3 Partial= 52 NotMet= 21 NA=  8  -> 3.9% Met (of 76 scoreable)
+  LeakageRisk                  Met=  4 Partial= 13 NotMet= 58 NA=  9  -> 5.3% Met (of 75 scoreable)
+  ExternalValidation           Met=  5 Partial= 10 NotMet= 61 NA=  8  -> 6.6% Met (of 76 scoreable)
+  BaselineFairness             Met= 54 Partial= 16 NotMet= 13 NA=  1  -> 65.1% Met (of 83 scoreable)
+  MetricCompleteness           Met= 71 Partial=  5 NotMet=  5 NA=  3  -> 87.7% Met (of 81 scoreable)
+  UncertaintyReporting         Met=  4 Partial=  5 NotMet= 66 NA=  9  -> 5.3% Met (of 75 scoreable)
+  HardwareLatencyReporting     Met= 44 Partial= 26 NotMet=  7 NA=  7  -> 57.1% Met (of 77 scoreable)
+  CodeDataAvailability         Met= 11 Partial= 41 NotMet= 22 NA= 10  -> 14.9% Met (of 74 scoreable)
+  Reproducibility              Met= 41 Partial= 32 NotMet=  3 NA=  8  -> 53.9% Met (of 76 scoreable)
+
+=== Breeding (n=40) vs Management (n=44) ===
+  DatasetRepresentativeness    Breeding 17/39  Management 31/39  p=0.0022
+  TrainTestIndependence        Breeding 3/37  Management 0/39  p=0.1105
+  LeakageRisk                  Breeding 3/36  Management 1/39  p=0.3452
+  ExternalValidation           Breeding 2/37  Management 3/39  p=1.0
+  BaselineFairness             Breeding 32/40  Management 22/43  p=0.0106
+  MetricCompleteness           Breeding 36/39  Management 35/42  p=0.3151
+  UncertaintyReporting         Breeding 3/36  Management 1/39  p=0.3452
+  HardwareLatencyReporting     Breeding 21/37  Management 23/40  p=1.0
+  CodeDataAvailability         Breeding 5/36  Management 6/38  p=1.0
+  Reproducibility              Breeding 21/36  Management 20/40  p=0.4978
+
+=== Controlled imaging (n=9) vs Field imaging (n=75) ===
+  DatasetRepresentativeness    Controlled 1/8  Field 47/70  p=0.0044
+  TrainTestIndependence        Controlled 1/7  Field 2/69  p=0.2547
+  LeakageRisk                  Controlled 1/7  Field 3/68  p=0.33
+  ExternalValidation           Controlled 1/7  Field 4/69  p=0.3917
+  BaselineFairness             Controlled 4/8  Field 50/75  p=0.4412
+  MetricCompleteness           Controlled 7/7  Field 64/74  p=0.5881
+  UncertaintyReporting         Controlled 1/7  Field 3/68  p=0.33
+  HardwareLatencyReporting     Controlled 5/8  Field 39/69  p=1.0
+  CodeDataAvailability         Controlled 4/7  Field 7/67  p=0.0078
+  Reproducibility              Controlled 4/7  Field 37/69  p=1.0
+
+=== Earlier (<=2023, n=28) vs Recent (>=2024, n=56) ===
+  DatasetRepresentativeness    Earlier 18/28  Recent 30/50  p=0.8101
+  TrainTestIndependence        Earlier 2/26  Recent 1/50  p=0.2681
+  LeakageRisk                  Earlier 2/26  Recent 2/49  p=0.6059
+  ExternalValidation           Earlier 2/26  Recent 3/50  p=1.0
+  BaselineFairness             Earlier 16/28  Recent 38/55  p=0.3337
+  MetricCompleteness           Earlier 24/27  Recent 47/54  p=1.0
+  UncertaintyReporting         Earlier 0/26  Recent 4/49  p=0.2914
+  HardwareLatencyReporting     Earlier 14/27  Recent 30/50  p=0.6299
+  CodeDataAvailability         Earlier 4/26  Recent 7/48  p=1.0
+  Reproducibility              Earlier 14/27  Recent 27/49  p=0.8141
+
+=== Measurement-only (n=26) vs Decision-support/Robotic (n=33) ===
+  DatasetRepresentativeness    MeasOnly 15/24  DecisionRobotic 22/30  p=0.5563
+  TrainTestIndependence        MeasOnly 2/23  DecisionRobotic 0/31  p=0.1768
+  LeakageRisk                  MeasOnly 2/23  DecisionRobotic 1/31  p=0.5688
+  ExternalValidation           MeasOnly 3/23  DecisionRobotic 2/31  p=0.6404
+  BaselineFairness             MeasOnly 14/26  DecisionRobotic 21/32  p=0.4246
+  MetricCompleteness           MeasOnly 21/26  DecisionRobotic 29/31  p=0.2275
+  UncertaintyReporting         MeasOnly 1/23  DecisionRobotic 1/31  p=1.0
+  HardwareLatencyReporting     MeasOnly 12/23  DecisionRobotic 22/32  p=0.2658
+  CodeDataAvailability         MeasOnly 4/23  DecisionRobotic 4/30  p=0.7153
+  Reproducibility              MeasOnly 14/24  DecisionRobotic 15/31  p=0.5879
+
+=== Significant (p<0.05) comparisons: 4 ===
+  Breeding_vs_Management / DatasetRepresentativeness: p=0.0022
+  Breeding_vs_Management / BaselineFairness: p=0.0106
+  Controlled_vs_Field / DatasetRepresentativeness: p=0.0044
+  Controlled_vs_Field / CodeDataAvailability: p=0.0078

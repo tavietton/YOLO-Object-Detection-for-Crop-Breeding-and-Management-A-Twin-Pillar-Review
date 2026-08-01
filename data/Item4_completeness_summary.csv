@@ -1,0 +1,16 @@
+Variable,Reported,NotReported,NotApplicable,PctReported
+AnchorBasedOrFree,80,3,1,96.4
+LossFunctionChange,24,60,0,28.6
+ParameterCount,35,49,0,41.7
+FLOPs,24,60,0,28.6
+InputResolution,65,19,0,77.4
+ModelFileSize,28,56,0,33.3
+OriginalImageCount,70,14,0,83.3
+AugmentedImageCount,38,45,1,45.8
+ObjectInstanceCount,36,46,2,43.9
+TrainValTestSplitRatio,66,18,0,78.6
+SitesSeasons,60,23,1,72.3
+IoUConvention,59,23,2,72.0
+ConfidenceThreshold,21,63,0,25.0
+License,21,63,0,25.0
+AnnotationProtocol,66,18,0,78.6

@@ -1,0 +1,21 @@
+Association analysis: 23 tests
+  significant at raw p < 0.05:          2
+  significant after Benjamini-Hochberg:  0
+  strongest signal: DatasetRepresentativeness (Quality_Breed_vs_Mgmt)
+    OR 0.199 [0.073, 0.543], p=0.0022, p_BH=0.051
+  from-scratch check (field-representative by pillar): breeding 17/39, management 31/39
+
+Inter-rater reliability (first vs second coder, n=20):
+  Tier                       kappa=0.66  (75% agreement)
+  DatasetRepresentativeness  kappa=1.00  (100% agreement)
+  TrainTestIndependence      kappa=1.00  (100% agreement)
+  LeakageRisk                kappa=1.00  (100% agreement)
+  ExternalValidation         kappa=1.00  (100% agreement)
+  BaselineFairness           kappa=1.00  (100% agreement)
+  MetricCompleteness         kappa=1.00  (100% agreement)
+  UncertaintyReporting       kappa=1.00  (100% agreement)
+  HardwareLatencyReporting   kappa=1.00  (100% agreement)
+  CodeDataAvailability       kappa=1.00  (100% agreement)
+  Reproducibility            kappa=1.00  (100% agreement)
+  AnalyticalAxis             kappa=1.00  (100% agreement)
+  OperationalAxis            kappa=1.00  (100% agreement)

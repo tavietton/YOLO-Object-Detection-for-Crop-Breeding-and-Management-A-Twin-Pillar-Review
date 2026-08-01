@@ -1,0 +1,30 @@
+Tier distribution (normalized): {'Tier 3': 64, 'Tier 2': 9, 'Ambiguous': 9, 'Tier 1': 2}
+SourceBasis: {'full_text': 73, 'abstract_only': 11}
+
+Cross-tab (Tier x Detector response, % Yes):
+  ExtraSmallObjectHead   T1=  0.0% (n=2)  T2= 11.1% (n=9)  T3=  7.8% (n=64)
+  MultiScaleFusion       T1=  0.0% (n=2)  T2= 33.3% (n=9)  T3= 39.1% (n=64)
+  ResolutionPreserving   T1=  0.0% (n=2)  T2=  0.0% (n=9)  T3= 18.8% (n=64)
+  DeformableConv         T1=  0.0% (n=2)  T2= 11.1% (n=9)  T3=  4.7% (n=64)
+  Attention              T1=  0.0% (n=2)  T2= 66.7% (n=9)  T3= 64.1% (n=64)
+  TransformerHybrid      T1=  0.0% (n=2)  T2= 22.2% (n=9)  T3=  6.2% (n=64)
+  LightweightBackbone    T1= 50.0% (n=2)  T2= 33.3% (n=9)  T3= 31.2% (n=64)
+  PruningQuantization    T1=  0.0% (n=2)  T2=  0.0% (n=9)  T3=  1.6% (n=64)
+  Tracking               T1=  0.0% (n=2)  T2=  0.0% (n=9)  T3=  6.2% (n=64)
+  Segmentation           T1=  0.0% (n=2)  T2= 22.2% (n=9)  T3=  6.2% (n=64)
+  PoseKeypoint           T1=  0.0% (n=2)  T2=  0.0% (n=9)  T3=  3.1% (n=64)
+  SyntheticData          T1= 50.0% (n=2)  T2= 22.2% (n=9)  T3= 23.4% (n=64)
+
+Fisher's exact test (Tier 3 low-visibility vs Tier 1+2, per detector response):
+  ExtraSmallObjectHead   OR=0.893  p=1.0  (Tier3: 5/61, Tier1/2: 1/11)
+  MultiScaleFusion       OR=1.852  p=0.5108  (Tier3: 25/61, Tier1/2: 3/11)
+  ResolutionPreserving   OR=inf  p=0.1922  (Tier3: 12/62, Tier1/2: 0/11)
+  DeformableConv         OR=0.517  p=0.4927  (Tier3: 3/61, Tier1/2: 1/11)
+  Attention              OR=1.553  p=0.5159  (Tier3: 41/63, Tier1/2: 6/11)
+  TransformerHybrid      OR=0.316  p=0.2258  (Tier3: 4/61, Tier1/2: 2/11)
+  LightweightBackbone    OR=0.833  p=1.0  (Tier3: 20/62, Tier1/2: 4/11)
+  PruningQuantization    OR=inf  p=1.0  (Tier3: 1/61, Tier1/2: 0/11)
+  Tracking               OR=inf  p=1.0  (Tier3: 4/62, Tier1/2: 0/11)
+  Segmentation           OR=0.31  p=0.2207  (Tier3: 4/62, Tier1/2: 2/11)
+  PoseKeypoint           OR=inf  p=1.0  (Tier3: 2/62, Tier1/2: 0/11)
+  SyntheticData          OR=0.833  p=1.0  (Tier3: 15/51, Tier1/2: 3/9)

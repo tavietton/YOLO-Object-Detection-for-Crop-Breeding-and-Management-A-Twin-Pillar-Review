@@ -1,0 +1,13 @@
+DetectorResponse,Tier3_Yes,Tier3_No,Tier1or2_Yes,Tier1or2_No,OddsRatio,p_value
+ExtraSmallObjectHead,5,56,1,10,0.893,1.0
+MultiScaleFusion,25,36,3,8,1.852,0.5108
+ResolutionPreserving,12,50,0,11,inf,0.1922
+DeformableConv,3,58,1,10,0.517,0.4927
+Attention,41,22,6,5,1.553,0.5159
+TransformerHybrid,4,57,2,9,0.316,0.2258
+LightweightBackbone,20,42,4,7,0.833,1.0
+PruningQuantization,1,60,0,11,inf,1.0
+Tracking,4,58,0,11,inf,1.0
+Segmentation,4,58,2,9,0.31,0.2207
+PoseKeypoint,2,60,0,11,inf,1.0
+SyntheticData,15,36,3,6,0.833,1.0

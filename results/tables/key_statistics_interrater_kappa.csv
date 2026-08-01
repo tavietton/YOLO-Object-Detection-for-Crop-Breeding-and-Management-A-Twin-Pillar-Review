@@ -1,0 +1,14 @@
+Variable,Cohen_kappa,Percent_agreement,n
+Tier,0.655,75.0,20
+DatasetRepresentativeness,1.0,100.0,20
+TrainTestIndependence,1.0,100.0,20
+LeakageRisk,1.0,100.0,20
+ExternalValidation,1.0,100.0,20
+BaselineFairness,1.0,100.0,20
+MetricCompleteness,1.0,100.0,20
+UncertaintyReporting,1.0,100.0,20
+HardwareLatencyReporting,1.0,100.0,20
+CodeDataAvailability,1.0,100.0,20
+Reproducibility,1.0,100.0,20
+AnalyticalAxis,1.0,100.0,20
+OperationalAxis,1.0,100.0,20
